@@ -1,0 +1,5 @@
+C:\Users\Informatica\Documents\Gestion-Opiniones\Publication-Service\pub-service\src\PubService.Persistence\obj\Debug\net8.0\PubService.Persistence.csproj.AssemblyReference.cache
+C:\Users\Informatica\Documents\Gestion-Opiniones\Publication-Service\pub-service\src\PubService.Persistence\obj\Debug\net8.0\PubService.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Informatica\Documents\Gestion-Opiniones\Publication-Service\pub-service\src\PubService.Persistence\obj\Debug\net8.0\PubService.Persistence.AssemblyInfoInputs.cache
+C:\Users\Informatica\Documents\Gestion-Opiniones\Publication-Service\pub-service\src\PubService.Persistence\obj\Debug\net8.0\PubService.Persistence.AssemblyInfo.cs
+C:\Users\Informatica\Documents\Gestion-Opiniones\Publication-Service\pub-service\src\PubService.Persistence\obj\Debug\net8.0\PubService.Persistence.csproj.CoreCompileInputs.cache
