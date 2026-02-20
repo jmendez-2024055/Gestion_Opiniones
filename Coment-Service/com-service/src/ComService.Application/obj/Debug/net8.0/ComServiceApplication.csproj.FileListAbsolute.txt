@@ -1,0 +1,15 @@
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\bin\Debug\net8.0\ComServiceApplication.deps.json
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\bin\Debug\net8.0\ComServiceApplication.dll
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\bin\Debug\net8.0\ComServiceApplication.pdb
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\bin\Debug\net8.0\ComServiceDomain.dll
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\bin\Debug\net8.0\ComServiceDomain.pdb
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.csproj.AssemblyReference.cache
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.AssemblyInfoInputs.cache
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.AssemblyInfo.cs
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.csproj.CoreCompileInputs.cache
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServi.0D3AD516.Up2Date
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.dll
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\refint\ComServiceApplication.dll
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ComServiceApplication.pdb
+C:\Users\Informatica\Documents\Coment-Service\com-service\src\ComService.Application\obj\Debug\net8.0\ref\ComServiceApplication.dll

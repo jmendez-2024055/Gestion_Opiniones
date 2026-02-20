@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "35rR5kLyh50Iwa7YodkjEyuOxM9PK62XoNecv2kfMZU=",
+  "Source": "ComServiceApi",
+  "BasePath": "_content/ComServiceApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
